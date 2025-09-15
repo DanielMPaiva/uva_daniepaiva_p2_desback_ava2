@@ -1,0 +1,38 @@
+1. Planejamento do Projeto
+1.1 Funcionalidades principais
+
+Autenticação segura (pacientes e secretárias).
+
+Cadastro de usuários (pacientes, secretárias/administradores).
+
+Login com JWT e proteção de rotas.
+
+Agendamento de consultas com verificação de conflitos de horário.
+
+Consulta automática de endereço a partir do CEP (ViaCEP).
+
+Integração com API de clima (OpenWeatherMap) para checar previsão no dia da consulta e marcar alerta (chuva).
+
+Painel administrativo com lista, filtro e gestão (confirmar/cancelar) de agendamentos.
+
+Notificações simples via e-mail (opcional) ou flag no painel.
+
+1.2 Escopo (MVP)
+
+Usuário: cadastro, login, editar perfil (incluindo CEP), ver agendamentos.
+
+Secretária/Admin: criar/editar/cancelar agendamentos, ver lista por data/cliente.
+
+Integrações externas: ViaCEP (preenchimento de endereço), OpenWeatherMap (previsão do dia da consulta).
+
+1.3 Protótipo rápido de telas (descrição)
+
+Tela de Login: e-mail, senha, botão "Entrar", link para cadastro.
+
+Tela de Cadastro: nome, e-mail, senha, telefone, CPF, CEP (autocompleta endereço), tipo de usuário (paciente/secretária opcional via invite).
+
+Tela Agendamento: selecionar data, horário (lista de horários ou timepicker com checagem), selecionar médico (se houver) ou especialidade, observações; ao salvar, checa conflito e consulta clima.
+
+Painel Admin: tabela com agendamentos (data, hora, paciente, status, alerta clima), botões para confirmar/editar/cancelar.
+
+Perfil: visualizar/editar dados pessoais.
